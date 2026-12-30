@@ -5,7 +5,7 @@ author:
         name: Paul Ruiz
         affiliation:
             - Queensland University of Technology
-        email: ruizpint@qut.edu.au
+        email: p.ruizpinto@studenti.unisr.it
 output:
     BiocStyle::html_document:
         self_contained: yes
@@ -1397,11 +1397,17 @@ These parameters are shared across multiple workflow steps.
 These values control the main preprocessing and filtering choices in
 `preprocessingMinfiEwasWater()`.
 
-For a new analysis, `make step1 MODEL=model1 NORM_METHODS=quantile` runs
-Step 1 with quantile normalisation. To change the method for an existing
-analysis, run `make clean MODEL=model1` first, then rerun the desired target
-with `NORM_METHODS=quantile`. Use a separate analysis name if you want to
-keep the earlier results for comparison.
+Starting with dnaEPICO 1.1.4, newly exported Makefiles use
+`adjustedfunnorm` by default, matching `preprocessingMinfiEwasWater()`.
+Updating the package leaves existing Makefiles unchanged. To reproduce an
+earlier analysis, check the original normalisation method and specify it
+explicitly. For example, `make step1 MODEL=model1 NORM_METHODS=quantile`
+selects quantile normalisation.
+
+Make can reuse existing Step 1 outputs when only the method changes. Use a
+new model name to compare methods and keep earlier results. To replace the
+outputs for an existing model, run `make clean MODEL=model1` before rerunning
+the desired target with the selected method.
 
 ## Step 2 parameters
 

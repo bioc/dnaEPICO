@@ -1,3 +1,29 @@
+CHANGES IN VERSION 1.1.4
+------------------------
+
+BUG FIXES
+
+    o [29-12-2026] Makefiles now use adjustedfunnorm
+      by default, matching preprocessingMinfiEwasWater(). 
+
+MAINTENANCE
+
+    o [29-12-2026] Updated the maintainer email address in the package
+      metadata, citation, help page and vignettes.
+
+CHANGES IN VERSION 1.1.3
+------------------------
+
+    o [27-11-2026] Quarto reports now log rendering progress and stop
+      after 30 minutes. The dashboard displays HTML and code fences in
+      analysis logs as plain text.
+
+CHANGES IN VERSION 1.1.2
+------------------------
+
+    o [27-11-2026] Updated the macOS and Windows checks for Bioconductor
+      3.24 and improved tests for the exported Make workflow.
+
 CHANGES IN VERSION 1.1.1
 ------------------------
 

@@ -10,7 +10,7 @@ bibentry(
       given = "Paul",
       family = "Ruiz",
       role = c("aut", "cre"),
-      email = "ruizpint@qut.edu.au",
+      email = "p.ruizpinto@studenti.unisr.it",
       comment = c(ORCID = "0009-0007-6714-3566")
     )
   ),

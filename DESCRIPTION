@@ -1,9 +1,9 @@
 Package: dnaEPICO
 Title: dnaEPICO: Analysis Pipeline for Illumina DNA Methylation Array Data
-Version: 1.1.3
-Date: 2026-08-18
+Version: 1.1.4
+Date: 2026-12-29
 Authors@R: person("Paul", "Ruiz Pinto", role = c("aut", "cre"),
-            email = "ruizpint@qut.edu.au",
+            email = "p.ruizpinto@studenti.unisr.it",
             comment = c(ORCID = "0009-0007-6714-3566"))
 Description:
     A modular and reproducible workflow for preprocessing and analysing
